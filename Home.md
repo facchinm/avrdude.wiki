@@ -15,6 +15,8 @@ A branch called `arduino-extrapatches` containing, you guessed right, the extra 
 
 In case we need to resync the repo with SVN, this strategy can be applied.
 
+IMPORTANT: an alternative `linuxspi` driver was recently added mainline; so at the moment `arduino-extrapatches` doesn't contain any commit from the original `linuxspi` patch (https://github.com/facchinm/avrdude/compare/39df580a0203dc503e10658e3d7a491887fe97ce..b5f8cd7f7235e441dccd7541e5c8c66d0096cafa)
+
 ```
 git reset HEAD~1 --hard  # this will remove the "final" merge commit
 ... apply the missing patches from mainline
